@@ -1,0 +1,6 @@
+{
+  "name": "PT. Vantara Medika Indonesia",
+  "description": "Platform program kemitraan kesehatan dan investasi terkelola PT. Vantara Medika Indonesia dengan program Vital Care Plan, Medical Care Plan, dan Premier Health Plan periode 17 minggu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
